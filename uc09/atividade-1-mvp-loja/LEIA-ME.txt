@@ -1,0 +1,53 @@
+SENAC | UC09 - Desenvolvimento de Sistemas
+ATIVIDADE 1 - MVP DE UMA LOJA
+Autor: Pedro Henrique Nascimento
+
+OBJETIVO
+Criar uma aplicação de desktop em Java que recebe o valor de uma venda,
+solicita um percentual de desconto apenas quando a venda supera R$ 500,00
+e informa o total em uma caixa de diálogo.
+
+TECNOLOGIA
+Java SE, Swing e Ant. Projeto com metadados para o Apache NetBeans.
+Código compatível com Java 8 ou superior. Não utiliza arquivos .form,
+editor visual, bibliotecas externas, banco de dados ou conexão à internet.
+
+COMO EXECUTAR NO NETBEANS
+1. Extraia o arquivo ZIP em uma pasta do computador.
+2. Abra o NetBeans e escolha File > Open Project (Arquivo > Abrir Projeto).
+3. Selecione a pasta Atividade1_Loja e confirme.
+4. Execute o projeto com F6 ou Run Project (Executar Projeto).
+5. Informe o valor, por exemplo 600,00, clique em Calcular total e digite 10
+   para obter o total de R$ 540,00.
+
+REGRAS E VALIDAÇÕES
+- O desconto é solicitado somente para valores estritamente acima de 500.
+- Aceita ponto ou vírgula como separador decimal, sem separador de milhares.
+- O valor da venda deve ser positivo e conter até duas casas decimais.
+- O percentual de desconto deve estar entre 0 e 100.
+- Entradas vazias, letras, símbolos e valores negativos são rejeitados.
+- Cancelar o diálogo de desconto retorna para a janela inicial.
+- O valor final é arredondado para duas casas decimais usando BigDecimal.
+
+ESTRUTURA
+src/loja/Main.java                  Janela, botão, eventos e diálogos.
+src/loja/CalculadoraVenda.java      Validações e cálculo.
+test/loja/TesteCalculadoraVenda.java Testes automatizados.
+nbproject/                         Configuração do projeto NetBeans.
+build.xml                          Tarefas Ant: compilar, executar e testar.
+
+TESTES
+Para rodar os testes pelo Ant, execute "ant test" ou escolha a tarefa test
+do arquivo build.xml no NetBeans. Não é necessário instalar JUnit.
+Consulte RESULTADO_TESTES.txt para os resultados dos testes automatizados.
+
+Roteiro de verificação da interface no NetBeans:
+- 250 ou 500: deve aparecer apenas a caixa de resultado.
+- 600, depois 10: deve abrir a caixa de desconto e mostrar R$ 540,00.
+- 600, depois 101: deve avisar do erro e pedir o percentual novamente.
+- 600, depois Cancelar: deve voltar à janela sem calcular.
+- Texto abc ou campo vazio: deve exibir aviso e manter a janela aberta.
+
+Os testes automatizados verificam a lógica de cálculo e validação.
+A verificação interativa das janelas deve ser feita no NetBeans, pois
+o ambiente usado para compilar não possui uma sessão gráfica.

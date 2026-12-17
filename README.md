@@ -16,11 +16,14 @@ Mais do que reunir exercícios, este repositório registra a evolução em conce
 
 | Projeto | Cenário | Conceitos praticados |
 |---|---|---|
+| [Atividade 1 — MVP de Loja](uc09/atividade-1-mvp-loja/) | Cálculo de valor final da venda | Swing por código, eventos, validação e cálculos monetários |
+| [Atividade 2 — NutriSoft](uc09/atividade-2-nutrisoft/) | Calculadoras nutricionais acadêmicas | Formulários Swing, eventos, validações e navegação |
+| [Atividade 3 — Agenda Nutricional](uc09/atividade-3-agenda-nutricional/) | Cadastro, listagem e finalização de consultas | JTable, listas em memória, regras de negócio e exceções |
 | [Atividade 4 — Diário de Pressão Arterial](uc09/atividade-4-diario-pressao/) | Registro e histórico local de medições | Swing, acessibilidade, validações, CSV e tratamento de exceções |
 
 ## Stack
 
-- Java
+- Java (JDK 21 recomendado)
 - Programação Orientada a Objetos
 - NetBeans
 - Java Swing e Ant
@@ -53,6 +56,9 @@ atividades-java-netbeans/
 ├── atividade-2-folha-pagamento-rh/
 ├── atividade-3-modulo-contabil-impostos/
 └── uc09/
+    ├── atividade-1-mvp-loja/
+    ├── atividade-2-nutrisoft/
+    ├── atividade-3-agenda-nutricional/
     └── atividade-4-diario-pressao/
 ```
 

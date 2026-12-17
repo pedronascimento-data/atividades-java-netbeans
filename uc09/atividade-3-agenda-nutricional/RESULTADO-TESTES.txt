@@ -1,0 +1,57 @@
+OK - nome sem espaços externos
+OK - CPF numérico normalizado
+OK - celular numérico normalizado
+OK - data válida em ano bissexto
+OK - idade e situação de paciente
+OK - idade opcional, CPF formatado e telefone fixo aceitos
+OK - nome obrigatório
+OK - CPF obrigatório
+OK - telefone obrigatório
+OK - data obrigatória
+OK - CPF inválido: 123
+OK - CPF inválido: abc.456.789-01
+OK - CPF inválido: 123-456.789.01
+OK - CPF inválido: 123456789012
+OK - telefone inválido: 1234
+OK - telefone inválido: (7a) 91234-5678
+OK - telefone inválido: 779123456789
+OK - telefone inválido: 77 91234-5678
+OK - data inválida: 2027-01-01
+OK - data inválida: 31/02/2027
+OK - data inválida: 29/02/2027
+OK - data inválida: 1/1/2027
+OK - data inválida: 01/13/2027
+OK - data inválida: 01/01/0000
+OK - idade inválida: -1
+OK - idade inválida: 131
+OK - idade inválida: 2.5
+OK - idade inválida: abc
+OK - idade inválida: 99999999999999
+OK - observação obrigatória no modelo
+OK - finalização salva estado e observações
+OK - impede finalizar novamente
+OK - tabela inicia vazia
+OK - exclusão sem seleção gera aviso
+OK - finalização sem seleção gera aviso
+OK - evento Nova consulta abre fluxo de cadastro
+OK - formulário vazio não cadastra
+OK - botão Cadastrar inclui e atualiza a tabela
+OK - cadastro válido solicita fechamento
+OK - tabela indica paciente existente e consulta pendente
+OK - tabela não permite edição indevida
+OK - segundo cadastro atualiza a tabela
+OK - cancelamento sem gravar
+OK - detalhes pendentes com checkbox desmarcada e bloqueada
+OK - botão visível somente em consulta pendente
+OK - observações em branco impedem finalização
+OK - finaliza exclusivamente a consulta selecionada após ordenar
+OK - tabela atualiza o status imediatamente
+OK - finalização solicita fechamento
+OK - texto da consulta salvo em memória
+OK - consulta realizada reabre com checkbox marcada e bloqueada
+OK - consulta realizada não pode ser finalizada novamente
+OK - consulta realizada exibe observações salvas
+OK - exclusão cancelada preserva registro
+OK - exclusão remove seleção correta e atualiza tabela
+OK - novo repositório inicia vazio (sem persistência)
+RESULTADO: 56 verificações aprovadas.

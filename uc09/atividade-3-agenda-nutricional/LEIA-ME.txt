@@ -1,0 +1,64 @@
+UC09 — Atividade 3
+AGENDA NUTRICIONAL
+Aluno: Pedro Henrique Nascimento
+
+REQUISITOS
+- Apache NetBeans com suporte a projetos Java SE com Ant.
+- Java JDK 21 (por exemplo, Eclipse Temurin 21).
+- Não é necessário banco de dados nem instalar bibliotecas externas.
+
+COMO ABRIR
+1. Extraia o arquivo ZIP em uma pasta de sua preferência.
+2. No NetBeans, selecione File > Open Project (Arquivo > Abrir Projeto).
+3. Selecione a pasta AgendaNutricional (que contém build.xml e nbproject).
+4. Se necessário, selecione o JDK 21 em Tools > Java Platforms e nas
+   propriedades do projeto (Libraries ou Bibliotecas, plataforma Java).
+5. Selecione o projeto e pressione F6 (Run Project).
+   A classe principal é br.com.agendanutricional.Main.
+
+FUNCIONAMENTO
+- Nova consulta: preencha nome, CPF, telefone e data; informe a idade, se
+  disponível, e assinale se já é paciente. Clique em Cadastrar.
+- Excluir consulta: selecione uma linha da tabela e confirme a exclusão.
+- Finalizar consulta: selecione uma consulta pendente, informe as observações
+  e clique em Finalizar. Consultas realizadas podem ser consultadas novamente,
+  mas permanecem bloqueadas para edição e nova finalização.
+- Os registros ficam somente em memória enquanto o programa estiver aberto.
+
+VALIDAÇÕES
+- CPF: formato 000.000.000-00 ou onze números; pontuação normalizada.
+  O enunciado solicita validação do formato, não dos dígitos verificadores.
+- Telefone: (00) 00000-0000, (00) 0000-0000, ou dez/onze números com DDD.
+- Data: DD/MM/AAAA, com validação de datas reais e anos bissextos.
+- Nome, CPF, telefone e data são obrigatórios.
+- Idade: incluída por constar no contexto do enunciado. Opcional, pois não
+  está entre os campos declarados obrigatórios; quando informada, aceita
+  números inteiros de 0 a 130 anos.
+- Observações obrigatórias para finalizar uma consulta.
+
+ESTRUTURA
+src/br/com/agendanutricional/
+  Main.java                  Inicialização da aplicação e janelas Swing
+  Consulta.java              Classe de dados da consulta
+  RepositorioConsulta.java   Operações sobre ArrayList em memória
+  ValidacaoConsulta.java     Validações e normalização de dados
+  ModeloTabelaConsulta.java  Modelo JTable
+  PainelPrincipal.java       Tela inicial
+  PainelCadastro.java        Cadastro de consulta
+  PainelDetalhes.java        Detalhes e finalização
+  Mensagens.java             Avisos e confirmação de exclusão
+  Estilo.java                Estilos compartilhados
+
+TESTES
+O projeto foi compilado com o compilador Java 21. Foram executadas 56 verificações
+automatizadas da lógica e dos componentes/eventos Swing em ambiente sem monitor
+(headless), sem falhas. A renderização dos painéis também foi inspecionada.
+Os dados usados nos testes são fictícios e não são inseridos durante o uso normal.
+
+Para repetir os testes em um ambiente com Ant configurado e JDK 21,
+execute "ant test" na pasta do projeto. Os testes não exigem JUnit.
+O arquivo RESULTADO-TESTES.txt apresenta o resultado obtido.
+
+A aplicação foi criada com Swing por código, não com o editor visual de
+formulários. Não houve execução do próprio NetBeans ou das janelas nativas do
+Windows no ambiente de teste; recomenda-se o teste final com F6 no computador.

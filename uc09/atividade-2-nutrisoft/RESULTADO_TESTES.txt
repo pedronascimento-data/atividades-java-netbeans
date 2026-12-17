@@ -1,0 +1,75 @@
+OK - IMC
+OK - IMC < 18,5
+OK - IMC = 18,5
+OK - IMC = 24,9
+OK - IMC = 24,99
+OK - IMC = 25
+OK - IMC = 29,9
+OK - IMC = 30
+OK - IMC = 39,9
+OK - IMC = 40
+OK - Basal (Homem)
+OK - Basal (Mulher)
+OK - Sedentário
+OK - Leve
+OK - Moderado
+OK - Ativo
+OK - Extremamente ativo
+OK - Carboidratos
+OK - Proteínas
+OK - Gorduras
+OK - Decimal com vírgula
+OK - Decimal com ponto
+OK - Idade inteira
+OK - Validação: Campo vazio
+OK - Validação: Texto
+OK - Validação: Zero
+OK - Validação: Negativo
+OK - Validação: NaN
+OK - Validação: Infinity
+OK - Validação: Idade decimal
+OK - Validação: Idade zero
+OK - Validação: Idade fora do limite do tipo int
+OK - Validação: Sexo ausente
+OK - Validação: Atividade ausente
+OK - Validação: Basal negativo
+OK - Validação: Altura zero na fórmula
+OK - Validação: Calorias negativas
+OK - Menu IMC
+OK - Menu Gasto Calórico
+OK - Menu Recomendações
+OK - Layout sem componentes fora dos limites: 01-menu.png (420x369)
+OK - IMC vazio
+OK - IMC texto inválido
+OK - IMC resultado Swing
+OK - IMC interpretação Swing
+OK - IMC limpa aviso
+OK - Layout sem componentes fora dos limites: 02-imc.png (648x416)
+OK - IMC remove resultado anterior inválido
+OK - Seleção inicial Mulher
+OK - Seleção inicial Homem
+OK - Seleção inicial de atividade
+OK - Lista de atividade com cinco opções e placeholder
+OK - Opção SEDENTARIO
+OK - Opção LEVE
+OK - Opção MODERADO
+OK - Opção ATIVO
+OK - Opção EXTREMAMENTE_ATIVO
+OK - Gasto sem sexo
+OK - Grupo exclusivo de sexo
+OK - Gasto sem peso
+OK - Gasto sem atividade
+OK - Gasto basal Swing
+OK - Gasto total Swing
+OK - Layout sem componentes fora dos limites: 03-gasto-calorico.png (648x548)
+OK - Gasto basal Mulher Swing
+OK - Gasto total Mulher Swing
+OK - Idade inválida na tela
+OK - Gasto limpa resultados inválidos
+OK - Recomendações vazias
+OK - Calorias inválidas
+OK - Carboidratos Swing
+OK - Proteínas Swing
+OK - Gorduras Swing
+OK - Layout sem componentes fora dos limites: 04-recomendacoes.png (648x408)
+Todos os 74 testes passaram.

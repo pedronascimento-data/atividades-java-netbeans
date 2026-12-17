@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="AgendaNutricional-impl" basedir=".." default="default">
+    <target name="init">
+        <property file="nbproject/private/private.properties"/>
+        <property file="nbproject/project.properties"/>
+    </target>
+    <target name="compile" depends="init">
+        <mkdir dir="${build.classes.dir}"/>
+        <javac srcdir="${src.dir}" destdir="${build.classes.dir}" release="21"
+               encoding="${source.encoding}" includeantruntime="false"/>
+        <copy todir="${build.classes.dir}">
+            <fileset dir="${src.dir}" excludes="**/*.java,**/*.form"/>
+        </copy>
+    </target>
+    <target name="jar" depends="compile">
+        <mkdir dir="${dist.dir}"/>
+        <jar destfile="${dist.jar}" basedir="${build.classes.dir}" manifest="${manifest.file}"/>
+    </target>
+    <target name="default" depends="jar, test"/>
+    <target name="run" depends="compile">
+        <java classname="${main.class}" fork="true" failonerror="true" classpath="${run.classpath}"/>
+    </target>
+    <target name="clean" depends="init">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+    <target name="compile-single" depends="compile"/>
+    <target name="run-single" depends="compile">
+        <java classname="${run.class}" fork="true" failonerror="true" classpath="${run.classpath}"/>
+    </target>
+    <target name="debug" depends="compile">
+        <java classname="${main.class}" fork="true" classpath="${run.classpath}">
+            <jvmarg line="${run.jvmargs}"/>
+        </java>
+    </target>
+</project>

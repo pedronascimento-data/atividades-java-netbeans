@@ -1,0 +1,95 @@
+SENAC | UC09 - Desenvolvimento de Sistemas
+ATIVIDADE 2 - NUTRISOFT
+Autor: Pedro Henrique Nascimento
+
+OBJETIVO
+Aplicação desktop acadêmica para calcular IMC, gasto calórico basal e total,
+e a distribuição matemática de macronutrientes conforme a atividade.
+
+TECNOLOGIA
+Java SE (Java 8 ou superior), Swing, GroupLayout e Ant.
+Projeto com metadados do Apache NetBeans e quatro formulários .form de
+JPanel, destinados à edição na aba Design do GUI Builder (Matisse).
+Os painéis são exibidos por um JFrame principal e JDialogs modais,
+vinculados à janela principal. Não há dependências externas.
+
+COMO ABRIR E EXECUTAR
+1. Extraia o ZIP.
+2. Abra o Apache NetBeans com o suporte a Java SE instalado.
+3. Acesse File > Open Project (Arquivo > Abrir projeto).
+4. Selecione a pasta Atividade2_NutriSoft.
+5. Execute com F6 (Run Project). A tela NutriSoft será exibida.
+6. Clique em cada botão para abrir seu respectivo diálogo.
+7. Feche o diálogo pelo X para retornar ao menu.
+
+COMO EDITAR VISUALMENTE
+Em Source Packages > nutrisoft, dê dois cliques em cada formulário:
+TelaInicial.java, TelaIMC.java, TelaGastoCalorico.java ou
+TelaRecomendacoes.java. Selecione a aba Design para ver e editar os
+componentes e seus layouts. Os arquivos .form acompanham as classes;
+não devem ser excluídos. Os eventos ActionPerformed contêm a lógica.
+
+Os arquivos .form e o código de inicialização foram preparados de forma
+programática e correspondem aos mesmos componentes e propriedades.
+A compilação, os eventos dos botões e a renderização dos painéis foram
+verificados, mas o IDE NetBeans não estava disponível neste ambiente.
+Antes da entrega, confirme a abertura das quatro abas Design e a
+execução das janelas modais no NetBeans.
+
+REGRAS
+- IMC: peso em kg dividido pela altura em metros ao quadrado.
+- Interpretação: <18,5 Magreza; <25 Normal; <30 Sobrepeso; <40 Obesidade;
+  a partir de 40 Obesidade grave. Os intervalos são contíguos e usam
+  o IMC sem arredondamento para classificar.
+- Gasto basal:
+  Homem: 66 + 13,8 x peso + 5 x altura - 6,8 x idade.
+  Mulher: 655 + 9,6 x peso + 1,9 x altura - 4,7 x idade.
+  A altura é informada em centímetros e a idade em anos inteiros.
+- Gasto total: basal multiplicado pelo fator da atividade escolhida:
+  Sedentário 1,2; Leve 1,375; Moderado 1,55; Ativo 1,725;
+  Extremamente ativo 1,9.
+- Recomendações: 50% das calorias informadas / 4 (carboidratos);
+  25% / 4 (proteínas); 25% / 9 (gorduras). Resultados em gramas.
+- Os resultados são exibidos com duas casas decimais, em português do Brasil.
+- Entradas vazias, letras, valores não positivos, não finitos e idade
+  fracionária são rejeitados. Aceitam-se vírgula ou ponto decimal, sem
+  separadores de milhar. Sexo e atividade são obrigatórios.
+- Mensagens amigáveis aparecem no painel de aviso, sem encerrar o programa;
+  resultados anteriores são limpos caso a nova entrada seja inválida.
+- Os cálculos são apenas uma implementação acadêmica das fórmulas
+  solicitadas, não um diagnóstico ou prescrição nutricional.
+
+ESTRUTURA
+src/nutrisoft/Main.java                  Inicialização da aplicação.
+src/nutrisoft/TelaInicial.java/.form     Menu principal.
+src/nutrisoft/TelaIMC.java/.form         Cálculo e classificação do IMC.
+src/nutrisoft/TelaGastoCalorico.java/.form
+                                        Gasto basal e total.
+src/nutrisoft/TelaRecomendacoes.java/.form
+                                        Distribuição de macronutrientes.
+src/nutrisoft/Calculos.java              Fórmulas, validações e formatação.
+test/nutrisoft/TesteNutriSoft.java        Testes automatizados.
+nbproject/                              Configurações do NetBeans.
+build.xml                               Tarefas Ant.
+evidencias/                             Imagens dos painéis Swing renderizados.
+
+TESTES
+O arquivo RESULTADO_TESTES.txt contém os 74 testes executados.
+Eles cobrem cálculos, faixas, entradas inválidas, seleção exclusiva de
+sexo, todos os níveis de atividade, interação dos botões e resultados
+exibidos. Eles podem ser repetidos com "ant test".
+As imagens em evidencias/ são renderizações dos painéis Swing reais
+obtidas automaticamente durante os testes (sem as molduras de janela).
+Não são capturas do editor visual do NetBeans.
+
+ROTEIRO DE CONFERÊNCIA NO COMPUTADOR
+- Abrir o programa e verificar os três botões de navegação.
+- IMC: altura 1,75 e peso 70; resultado 22,86 kg/m²; Normal.
+- Gasto calórico: Homem, peso 70, altura 175, idade 30, Moderado;
+  basal 1.703,00 kcal/dia; total 2.639,65 kcal/dia.
+- Recomendações: inserir 2000 como número de teste da fórmula;
+  resultados 250,00 g; 125,00 g; 55,56 g.
+- Em cada tela, apagar um campo, clicar em Calcular e verificar o aviso;
+  repetir com texto ou zero e confirmar que não há travamento.
+- Verificar no gasto calórico sexo e atividade desmarcados.
+- Fechar cada diálogo e confirmar que o menu principal continua aberto.

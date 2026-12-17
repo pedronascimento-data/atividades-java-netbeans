@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="AgendaNutricional" default="default" basedir=".">
+    <description>Projeto Java SE com Ant - Agenda Nutricional (UC09, Atividade 3).</description>
+    <import file="nbproject/build-impl.xml"/>
+    <!-- Testes independentes de JUnit e de qualquer biblioteca externa. -->
+    <target name="test" depends="compile" description="Executa os testes automatizados">
+        <mkdir dir="${build.test.classes.dir}"/>
+        <javac srcdir="${test.src.dir}" destdir="${build.test.classes.dir}" encoding="UTF-8"
+               release="21" includeantruntime="false" classpath="${build.classes.dir}"/>
+        <java classname="br.com.agendanutricional.TestesAgenda" fork="true" failonerror="true">
+            <jvmarg value="-Djava.awt.headless=true"/>
+            <classpath path="${build.classes.dir}:${build.test.classes.dir}"/>
+        </java>
+    </target>
+</project>

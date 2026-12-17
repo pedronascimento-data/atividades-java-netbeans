@@ -1,0 +1,24 @@
+OK - venda 250 / desconto 0% / solicita desconto: false / total 250.00
+OK - venda 499,99 / desconto 0% / solicita desconto: false / total 499.99
+OK - venda 500 / desconto 0% / solicita desconto: false / total 500.00
+OK - venda 500 / desconto 10% / solicita desconto: false / total 500.00
+OK - venda 500,01 / desconto 10% / solicita desconto: true / total 450.01
+OK - venda 600 / desconto 10% / solicita desconto: true / total 540.00
+OK - venda 750,50 / desconto 12,5% / solicita desconto: true / total 656.69
+OK - venda 1000 / desconto 0% / solicita desconto: true / total 1000.00
+OK - venda 1000 / desconto 100% / solicita desconto: true / total 0.00
+OK - venda 600.05 / desconto 10% / solicita desconto: true / total 540.05
+OK - venda inválida rejeitada: ""
+OK - venda inválida rejeitada: "abc"
+OK - venda inválida rejeitada: "-20"
+OK - venda inválida rejeitada: "0"
+OK - venda inválida rejeitada: "10,123"
+OK - venda inválida rejeitada: "1.000,00"
+OK - venda inválida rejeitada: "NaN"
+OK - venda inválida rejeitada: "Infinity"
+OK - desconto inválido rejeitado: ""
+OK - desconto inválido rejeitado: "dez"
+OK - desconto inválido rejeitado: "-1"
+OK - desconto inválido rejeitado: "101"
+OK - desconto inválido rejeitado: "10%"
+Todos os 23 testes passaram.
