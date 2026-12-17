@@ -1,0 +1,78 @@
+OK - data bissexta
+OK - hora válida
+OK - pressões e estresse
+OK - rejeita data inválida: 
+OK - rejeita data inválida: 31/02/2026
+OK - rejeita data inválida: 29/02/2027
+OK - rejeita data inválida: 1/2/2026
+OK - rejeita data inválida: 2026-12-16
+OK - rejeita data inválida: 01/01/0000
+OK - rejeita hora inválida: 
+OK - rejeita hora inválida: 24:00
+OK - rejeita hora inválida: 12:60
+OK - rejeita hora inválida: 8:30
+OK - rejeita hora inválida: 08h30
+OK - rejeita hora inválida: abc
+OK - rejeita pressão inválida: 
+OK - rejeita pressão inválida: 0
+OK - rejeita pressão inválida: -5
+OK - rejeita pressão inválida: 12,5
+OK - rejeita pressão inválida: 12.5
+OK - rejeita pressão inválida: abc
+OK - rejeita pressão inválida: 2147483648
+OK - meia-noite válida
+OK - último minuto do dia válido
+OK - serialização CSV e leitura equivalentes
+OK - rejeita linha CSV inválida
+OK - primeira abertura sem arquivo inicia vazia
+OK - primeira gravação cria o CSV
+OK - segunda gravação preserva o histórico
+OK - nova instância recarrega registros
+OK - um único cabeçalho CSV
+OK - estresse salvo em UTF-8
+OK - falha de leitura preserva arquivo existente
+OK - JTable inicia vazia
+OK - todos os rótulos associados aos controles
+OK - acessibilidade e tooltip: Data (DD/MM/AAAA):
+OK - acessibilidade e tooltip: Hora (HH:MM):
+OK - acessibilidade e tooltip: Pressão sistólica (mmHg):
+OK - acessibilidade e tooltip: Pressão diastólica (mmHg):
+OK - acessibilidade e tooltip: Histórico de medições
+OK - acessibilidade e tooltip: Data da medição
+OK - acessibilidade e tooltip: Hora da medição
+OK - acessibilidade e tooltip: Pressão sistólica
+OK - acessibilidade e tooltip: Pressão diastólica
+OK - acessibilidade e tooltip: Situação de estresse
+OK - acessibilidade e tooltip: Salvar medição
+OK - acessibilidade e tooltip: Histórico de medições
+OK - fontes ampliadas
+OK - sete atalhos Alt sem conflito
+OK - foco inicial na data
+OK - ordem Tab 0
+OK - ordem Shift+Tab 0
+OK - ordem Tab 1
+OK - ordem Shift+Tab 1
+OK - ordem Tab 2
+OK - ordem Shift+Tab 2
+OK - ordem Tab 3
+OK - ordem Shift+Tab 3
+OK - ordem Tab 4
+OK - ordem Shift+Tab 4
+OK - ordem Tab 5
+OK - ordem Shift+Tab 5
+OK - ordem Tab 6
+OK - ordem Shift+Tab 6
+OK - Tab sai da tabela
+OK - campo vazio não grava e mostra aviso
+OK - botão Salvar grava e atualiza a tabela
+OK - situação de estresse na tabela
+OK - confirmação de gravação
+OK - limpa os valores de pressão após salvar
+OK - Ctrl+S mapeado
+OK - atalho Ctrl+S grava nova medição
+OK - histórico exibido automaticamente na reabertura
+OK - histórico não permite edição acidental
+OK - falha de leitura é amigável
+OK - falha de gravação mantém os campos e mostra aviso
+OK - falha não apaga arquivo
+RESULTADO: 77 verificações aprovadas.

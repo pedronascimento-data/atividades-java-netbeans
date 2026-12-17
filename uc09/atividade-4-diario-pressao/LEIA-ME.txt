@@ -1,0 +1,97 @@
+SENAC | UC09 - Desenvolvimento de Sistemas
+ATIVIDADE 4 - DIÁRIO DE PRESSÃO ARTERIAL
+Aluno: Pedro Henrique Nascimento
+
+OBJETIVO
+Aplicação desktop para registrar data, hora, pressão sistólica, pressão
+diastólica e situação de estresse; salvar o histórico em CSV local e exibi-lo
+na mesma tela. O aplicativo apenas registra dados, sem avaliação clínica.
+
+REQUISITOS
+Apache NetBeans com suporte Java SE e Ant; JDK 21. Não há bibliotecas
+externas, banco de dados, conexão de rede ou cadastro de usuário.
+
+COMO EXECUTAR
+1. Extraia o ZIP.
+2. No NetBeans: File > Open Project.
+3. Selecione a pasta Atividade4_DiarioPressao.
+4. Pressione F6. Classe principal: diariopressao.Main.
+5. Preencha data, hora e as duas medidas; assinale estresse se aplicável.
+6. Clique em Salvar medição.
+7. Feche e reabra o programa: as medições salvas aparecem na tabela.
+
+ARQUIVO DO HISTÓRICO
+O programa cria automaticamente um arquivo CSV no diretório pessoal do
+usuário: DiarioPressao/medicoes.csv.
+No Windows, abra o Explorador de Arquivos e digite na barra de endereços:
+%USERPROFILE%\DiarioPressao
+O caminho completo também aparece no rodapé da tela.
+O CSV usa UTF-8, separador ponto e vírgula e um único cabeçalho:
+Data;Hora;Sistólica (mmHg);Diastólica (mmHg);Estresse
+O arquivo pode ser copiado e levado ao médico. Ele contém dados pessoais
+em texto simples: mantenha-o em local seguro e compartilhe somente com
+autorização. O programa não envia os dados pela internet.
+A aplicação é projetada para uma única instância em execução por vez.
+
+ACESSIBILIDADE E USABILIDADE
+- Fonte ampliada: 20 pontos nos campos e rótulos, 19 na tabela.
+- Alto contraste, botão amplo e mensagens amigáveis.
+- Todos os controles principais possuem nomes e descrições acessíveis e
+  tooltips. JLabel.setLabelFor associa rótulos aos campos e à tabela.
+- Ordem Tab: Data > Hora > Sistólica > Diastólica > Estresse > Salvar >
+  Histórico. Shift+Tab percorre a sequência inversa.
+- A tabela é somente leitura, e suas linhas podem ser navegadas com setas.
+- Atalhos de teclado:
+  Alt+D = Data; Alt+H = Hora; Alt+P = Pressão sistólica;
+  Alt+I = Pressão diastólica; Alt+E = Estresse;
+  Alt+S ou Ctrl+S = Salvar medição; Alt+M = Histórico.
+  Enter também aciona o botão padrão da janela.
+- Data e hora vêm inicialmente preenchidas com a data e hora locais e
+  podem ser alteradas. Após salvar, os campos de pressão são limpos.
+
+VALIDAÇÕES E TRATAMENTO DE FALHAS
+- Campos de data, hora e pressões são obrigatórios.
+- Datas reais no formato DD/MM/AAAA (incluindo anos bissextos).
+- Horário 24 h no formato HH:MM.
+- Pressões devem ser números inteiros positivos. Não são usados limites
+  clínicos, classificação ou recomendações médicas.
+- Se ocorrer erro, a medição não é gravada e os valores digitados são
+  mantidos; a mensagem orienta a conferência dos dados ou do arquivo.
+- O histórico é lido antes de salvar, preservando as medições anteriores.
+  Um arquivo temporário é criado, e o original é substituído somente
+  após a nova gravação. Um arquivo malformado não é sobrescrito.
+
+ESTRUTURA
+src/diariopressao/Main.java             Janela principal
+src/diariopressao/PainelDiario.java     Interface e eventos
+src/diariopressao/Medicao.java         Modelo da medição
+src/diariopressao/Validacao.java       Validação dos valores
+src/diariopressao/ArquivoMedicoes.java Leitura e gravação de CSV
+src/diariopressao/ModeloHistorico.java Modelo JTable
+src/diariopressao/OrdemFoco.java       Política de foco
+src/diariopressao/Mensagens.java       Mensagens de erro
+test/diariopressao/TesteDiarioPressao.java   Testes sem dependências
+nbproject/                              Configuração NetBeans
+build.xml                               Tarefas Ant
+
+TESTES
+77 verificações automatizadas passaram. Consulte RESULTADO_TESTES.txt.
+Para repetir, execute ant test na pasta do projeto com Ant e JDK 21.
+A evidência em evidencias/tela-diario.png é uma renderização real dos
+componentes Swing com dados fictícios e caminho de arquivo temporário.
+A compilação, persistência, ações Swing e política de foco foram testadas
+em ambiente sem monitor. A navegação nativa por teclado, os atalhos Alt+,
+o leitor de tela e as janelas do Windows ainda devem ser conferidos
+diretamente no NetBeans do computador, pois o ambiente de teste não
+possui o IDE nem uma sessão gráfica. A interface foi construída por
+código Swing; o enunciado não exige o editor visual.
+
+ROTEIRO DE CONFERÊNCIA
+1. Pressione Tab e Shift+Tab e confira a ordem descrita.
+2. Use Alt+D e Alt+H para acessar data e hora.
+3. Cadastre uma medição de teste e verifique a linha no histórico.
+4. Grave outra utilizando Ctrl+S.
+5. Informe um valor não numérico ou uma data impossível: deve aparecer
+   uma mensagem de aviso sem cadastrar um registro.
+6. Feche e reabra a aplicação: os registros devem continuar visíveis.
+7. Abra o CSV no Explorador de Arquivos e confira os registros.

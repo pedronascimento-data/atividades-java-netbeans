@@ -1,10 +1,10 @@
-# Java POO — Atividades Práticas no NetBeans
+# Java — Atividades Práticas no NetBeans
 
-Repositório com três projetos acadêmicos desenvolvidos em Java para praticar **orientação a objetos** aplicada a problemas de negócio.
+Repositório de projetos acadêmicos desenvolvidos em Java no SENAC para praticar **orientação a objetos**, interfaces desktop e implementação de requisitos de negócio.
 
 Mais do que reunir exercícios, este repositório registra a evolução em conceitos fundamentais para desenvolvimento Java.
 
-## Projetos
+## Projetos — Programação Orientada a Objetos
 
 | Projeto | Cenário | Conceitos praticados |
 |---|---|---|
@@ -12,11 +12,18 @@ Mais do que reunir exercícios, este repositório registra a evolução em conce
 | [Atividade 2 — Folha de Pagamento](atividade-2-folha-pagamento-rh/) | Processamento de funcionários assalariados e horistas | classe abstrata, herança, sobrescrita e polimorfismo |
 | [Atividade 3 — Módulo Contábil](atividade-3-modulo-contabil-impostos/) | Cálculo de PIS e IPI | interfaces, polimorfismo, listas e organização de regras de cálculo |
 
+## Projetos — UC09: Interfaces desktop
+
+| Projeto | Cenário | Conceitos praticados |
+|---|---|---|
+| [Atividade 4 — Diário de Pressão Arterial](uc09/atividade-4-diario-pressao/) | Registro e histórico local de medições | Swing, acessibilidade, validações, CSV e tratamento de exceções |
+
 ## Stack
 
 - Java
 - Programação Orientada a Objetos
 - NetBeans
+- Java Swing e Ant
 - Git e GitHub
 
 ## Competências demonstradas
@@ -44,7 +51,9 @@ Cada pasta é um projeto NetBeans independente.
 atividades-java-netbeans/
 ├── atividade-1-agencia-viagens/
 ├── atividade-2-folha-pagamento-rh/
-└── atividade-3-modulo-contabil-impostos/
+├── atividade-3-modulo-contabil-impostos/
+└── uc09/
+    └── atividade-4-diario-pressao/
 ```
 
 ---
